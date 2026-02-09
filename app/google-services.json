@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "945938030197",
+    "project_id": "haushaltsheld-b1bc6",
+    "storage_bucket": "haushaltsheld-b1bc6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945938030197:android:bbb5a6e427fcf310e9223c",
+        "android_client_info": {
+          "package_name": "com.example.haushaltsheld"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB52McoF5kVgX6fcIecP9fy7jPcYO_9ejg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
